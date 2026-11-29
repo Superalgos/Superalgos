@@ -278,6 +278,10 @@ exports.newSocialTradingModulesClientInterface = function newSocialTradingModule
         try {
             let event = NT.projects.socialTrading.modules.event.newSocialTradingModulesEvent()
             event.initialize(eventReceived)
+            // Preserve the negative flag from the incoming event configuration, if present.
+            if (eventReceived.negative === true) {
+                event.isNegative = true
+            }
             event.run()
 
             SA.projects.socialTrading.globals.memory.maps.EVENTS.set(eventReceived.eventId, event)

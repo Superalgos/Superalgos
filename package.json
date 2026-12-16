@@ -68,12 +68,12 @@
     "ndjson": "^2.0.0",
     "node-fetch": "^2.6.6",
     "node-static": "^0.7.11",
-    "npm": ">=10.3.0",
+    "npm": ">=12.2.3",
     "open": "^8.4.0",
     "pako": "^2.1.0",
     "path": "^0.12.7",
     "pg": "^8.11.0",
-    "pm2": "^5.2.2",
+    "pm2": "^7.1.4",
     "simple-git": "^3.13.0",
     "sqlite3": "^5.1.6",
     "telegraf": "^4.11.2",
@@ -95,7 +95,7 @@
   "optionalDependencies": {
     "@tensorflow/tfjs-node": "^2.8.6",
     "electron": "^21.3.1",
-    "electron-builder": "^23.6.0",
+    "electron-builder": "^26.18.0",
     "electron-updater": "^4.6.1"
   },
   "devDependencies": {

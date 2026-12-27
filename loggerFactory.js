@@ -68,7 +68,8 @@ exports.loggerFactory = function loggerFactory(logFileDirectory, type) {
                 format: fileFormat,
                 level: 'error',
                 datePattern: 'YYYY-MM-DD',
-                maxFiles: '14d',
+                maxSize: '50m',
+                maxFiles: 30,
                 zippedArchive: true,
                 handleExceptions: true
             }),
@@ -76,7 +77,8 @@ exports.loggerFactory = function loggerFactory(logFileDirectory, type) {
                 filename: filePathParts.concat(['combined', '%DATE%.log']).join('/'),
                 format: fileFormat,
                 datePattern: 'YYYY-MM-DD',
-                maxFiles: '14d',
+                maxSize: '50m',
+                maxFiles: 30,
                 zippedArchive: true,
                 level: consoleLogLevel == 'debug' ? 'debug' : 'info'
             }),

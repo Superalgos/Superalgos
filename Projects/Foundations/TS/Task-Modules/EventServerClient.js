@@ -66,6 +66,7 @@
                     
                     /* Send keepalive message every 10 seconds */
                     isAlive = true
+                    clearInterval(pingInterval)
                     pingInterval = setInterval(ping, 10000)
 
                     if (callBackFunction !== undefined) {
@@ -173,6 +174,7 @@
 
     function ping() {
         if (isAlive === false) {
+            clearInterval(pingInterval)
             WEB_SOCKETS_CLIENT.terminate()
             SA.logger.error('Task Server -> Event Server Client -> No connection keep-alive signal received. Terminating and trying to re-initialize.')
             setuptWebSockets()
